@@ -315,6 +315,11 @@
     "url": "https://github.com/nostr-protocol/nips/blob/master/7D.md"
   },
   {
+    "title": "NIP-82: Software Applications",
+    "file": "82.md",
+    "url": "https://github.com/nostr-protocol/nips/blob/master/82.md"
+  },
+  {
     "title": "NIP-84: Highlights",
     "file": "84.md",
     "url": "https://github.com/nostr-protocol/nips/blob/master/84.md"
